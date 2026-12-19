@@ -1,16 +1,16 @@
 {
-  "version": "1.4.0-debug.166",
+  "version": "1.4.0-debug.167",
   "apk": {
-    "url": "https://github.com/Dah3l/AuralPlayer-debug/releases/download/v1.4.0-debug.166/auralplayer.v1.4.0-debug.166.apk",
-    "sha256": "8673b48105d0d4e33fe9c1466b5489f7547afdff0fc88490f0dfa7c86e2f634a",
-    "size": 34893081
+    "url": "https://github.com/Dah3l/AuralPlayer-debug/releases/download/v1.4.0-debug.167/auralplayer.v1.4.0-debug.167.apk",
+    "sha256": "7c61751d166f297e0017cb26b994c737b24f7c2550957157628d48838d12cd31",
+    "size": 34895553
   },
   "patches": [
     {
-      "fromVersion": "1.4.0-debug.165",
-      "url": "https://github.com/Dah3l/AuralPlayer-debug/releases/download/v1.4.0-debug.166/auralplayer.v1.4.0-debug.165-to-v1.4.0-debug.166.delta",
-      "sha256": "5622586a42ca7f3b02f04c5e842d1d12cf840717e6dc308e4fcb157083e58cd8",
-      "size": 1821947
+      "fromVersion": "1.4.0-debug.166",
+      "url": "https://github.com/Dah3l/AuralPlayer-debug/releases/download/v1.4.0-debug.167/auralplayer.v1.4.0-debug.166-to-v1.4.0-debug.167.delta",
+      "sha256": "134fe7141eb36e0235b29a895b98bf8d07a2ed6ab3e86c786f1cdf5df9cefb39",
+      "size": 3334443
     }
   ]
 }
